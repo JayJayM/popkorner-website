@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="NightFill" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#10034A" offset="0"/><stop stop-color="#14095C" offset="1"/></linearGradient>
+    <linearGradient id="PopcornFill" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#FFDA66" offset="0"/><stop stop-color="#FFCB39" offset="1"/></linearGradient>
+    <linearGradient id="KernelFill" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#FFDC6C" offset="0"/><stop stop-color="#FFCB38" offset="1"/></linearGradient>
+    <linearGradient id="CartonFill" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#FF302E" offset="0"/><stop stop-color="#F92126" offset="1"/></linearGradient>
+    <linearGradient id="StripeFill" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#FFF9EC" offset="0"/><stop stop-color="#FFF5E3" offset="1"/></linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#NightFill)"/>
+  <path id="Popcorn" fill="url(#PopcornFill)" d="M 207 490 C 183 387 250 313 335 317 C 346 241 406 193 471 193 C 544 193 593 235 609 293 C 670 270 730 308 734 373 C 794 385 836 436 817 496 L 764 570 H 253 Z"/>
+  <path id="Kernel" fill="url(#KernelFill)" d="M 728 121 C 734 95 755 80 781 80 C 807 80 828 96 833 121 C 857 127 871 148 871 172 C 871 197 854 219 830 223 C 823 246 803 260 780 260 C 756 260 736 245 730 223 C 706 218 690 197 690 172 C 690 148 705 127 728 121 Z"/>
+  <path id="Carton" fill="url(#CartonFill)" d="M 186 519 C 175 467 218 451 280 451 C 323 451 374 463 400 492 L 624 492 C 650 463 701 451 744 451 C 806 451 849 467 838 519 L 757 841 C 746 888 717 915 668 915 H 356 C 307 915 278 888 267 841 Z"/>
+  <path id="Stripe" fill="url(#StripeFill)" d="M 400 492 C 441 437 583 437 624 492 L 576 915 H 448 Z"/>
+</svg>
